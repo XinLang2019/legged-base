@@ -17,9 +17,7 @@
 
 ## Train 
 
-python legged_gym/scripts/train.py \
-    --task=go2_amp \
-    --headless
+ - `python legged_gym/scripts/train.py --task=a1 --headless`
 
 ## Play 
-
+ - `python legged_gym/scripts/play.py --task=a1`
